@@ -102,13 +102,11 @@ I'm a software engineer in the Bay Area building **agent systems**, **developer 
 
 ## Tools I reach for
 
-| | |
-|---|---|
-| **Languages** | Rust · TypeScript · Python · Swift · Go |
-| **Agents** | WebMCP · MCP · Claude Code · Codex · JupyterLab extensions |
-| **Systems** | Tokio · wgpu · Cranelift · WebAssembly · Virtualization.framework |
-| **Web** | Nuxt · Vue · React · Next.js |
-| **Keyboards** | QMK · Vial · ZMK |
+- **Languages:** Rust · TypeScript · Python · Swift · Go
+- **Agents:** WebMCP · MCP · Claude Code · Codex · JupyterLab extensions
+- **Systems:** Tokio · wgpu · Cranelift · WebAssembly · Virtualization.framework
+- **Web:** Nuxt · Vue · React · Next.js
+- **Keyboards:** QMK · Vial · ZMK
 
 ## Get in touch
 
