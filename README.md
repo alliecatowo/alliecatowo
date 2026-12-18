@@ -1,55 +1,117 @@
-<h1 align="center">Allison Coleman</h1>
-<p align="center">
-Software engineer building agent-native systems, developer tools, languages, and weird computers.
-</p>
+<a href="https://allisons.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Allison Coleman: agent systems, developer tools, languages and runtimes. OpenAI WebMCP Challenge winner." src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://webmcp.devpost.com/project-gallery"><img src="https://img.shields.io/badge/OpenAI%20WebMCP%20Challenge-Winner-d4a017?style=for-the-badge" alt="OpenAI WebMCP Challenge Winner" /></a>
-  <a href="https://allisons.dev"><img src="https://img.shields.io/badge/Website-allisons.dev-111111?style=for-the-badge&logo=firebase&logoColor=white" alt="allisons.dev" /></a>
+  <a href="https://allisons.dev"><b>allisons.dev</b></a> ·
+  <a href="https://allisons.dev/resume">Résumé</a> ·
+  <a href="https://allisons.dev/projects">Projects</a> ·
+  <a href="https://allisons.dev/blog">Writing</a> ·
+  <a href="https://allisons.dev/contact">Contact</a>
 </p>
 
-```rust
-let allie = Engineer::new()
-    .focus(["agent systems", "developer tooling", "language/runtime design"])
-    .building(["jupyterlite-web-mcp", "patches", "gh-stories", "ticket-master"])
-    .location("Bay Area, California");
-```
+I'm a software engineer in the Bay Area building **agent systems**, **developer tools**, and **languages & runtimes**. I like agent workflows that are inspectable and reviewable, terminals that stay fast under agent-heavy load, and tools that put the model where the real state already lives. After hours, I maintain the firmware for my own split keyboards.
 
-## 🏆 JupyterLite WebMCP
+## 🏆 JupyterLite WebMCP: OpenAI WebMCP Challenge winner
 
-**Selected as one of 10 winners of the 2026 OpenAI WebMCP Challenge.**
+<a href="https://github.com/alliecatowo/jupyterlite-web-mcp"><img src="assets/projects/jupyterlite-webmcp.png" alt="JupyterLite WebMCP: a browser agent proposing a reviewable edit inside a live JupyterLite notebook" width="100%"></a>
 
-[JupyterLite WebMCP](https://github.com/alliecatowo/jupyterlite-web-mcp) lets an agent work inside the notebook you already have open — the same unsaved cells, current selection, running kernel, outputs, and review state — through WebMCP, with changes happening visibly in place.
+**Your notebook is already in the browser. Now your agent can be too.** A JupyterLab extension that gives a browser agent 22 WebMCP tools over the notebook you already have open: the same unsaved cells, selection, running kernel, outputs and review threads, with every change visible and reviewable in place. No server, no API key, no chatbot bolted on. Selected as one of 10 winners of the 2026 OpenAI WebMCP Challenge.
 
-**[Repo](https://github.com/alliecatowo/jupyterlite-web-mcp)** · **[Live demo](https://jupyterlite-web-mcp.vercel.app/lab/index.html)** · **[Devpost](https://devpost.com/software/jupyterlite-webmcp)**
+[**Repo**](https://github.com/alliecatowo/jupyterlite-web-mcp) · [**Live demo**](https://alliecatowo.github.io/jupyterlite-web-mcp/) · [**Write-up**](https://allisons.dev/projects/jupyterlite-webmcp) · [**Devpost**](https://devpost.com/software/jupyterlite-webmcp)
 
-## Social systems
+## Selected work
 
-- **[Patches](https://github.com/alliecatowo/patches)** — terminal-native social media: chronological, open-source, no ranking algorithm, with a full TUI and responsive web client.
-- **[GitHub Stories](https://github.com/alliecatowo/gh-stories)** — 24-hour Stories for GitHub, spanning a browser extension and a `gh` CLI/TUI.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/lumen"><img src="assets/projects/lumen.png" alt="Lumen playground" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/lumen">Lumen</a></b> · <sub>Rust · Cranelift · WASM</sub>
+      <br>Markdown-native, statically typed language for agent workflows: typed tools, capability grants, effect rows, deterministic mode.
+      <br><sub><a href="https://alliecatowo.github.io/lumen/">Docs &amp; playground</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/ticket-master"><img src="assets/projects/ticket-master.png" alt="Ticketmaster terminal UI reviewing a worker's ticket" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/ticket-master">Ticketmaster</a></b> · <sub>Rust · Tokio · axum</sub>
+      <br>Coding-agent runtime: chat in the terminal, hand work to background workers as tickets, then review and accept it. State is an append-only event log.
+      <br><sub><a href="https://alliecatowo.github.io/ticket-master/">Docs</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/glassy"><img src="assets/projects/glassy.png" alt="Glassy terminal emulator" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/glassy">Glassy</a></b> · <sub>Rust · wgpu · WGSL</sub>
+      <br>Lean GPU terminal emulator: instanced rendering, damage-only redraws, no idle frames. Built to run Claude Code.
+      <br><sub><a href="https://alliecatowo.github.io/glassy/">Site</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/patches"><img src="assets/projects/patches.png" alt="Patches terminal timeline" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/patches">Patches</a></b> · <sub>TypeScript · Ink · React</sub>
+      <br>A chronological social network you use from the terminal: TUI, web PWA, E2EE DMs, a federation lab, no ranking algorithm.
+      <br><sub><a href="https://patches-site.pages.dev">Site</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/puml"><img src="assets/projects/puml.png" alt="puml in-browser editor rendering a class diagram" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/puml">puml</a></b> · <sub>Rust · WebAssembly</sub>
+      <br>PlantUML-compatible diagrams with no Java or Graphviz: its own layout engine, SVG/PNG/PDF output, CLI, LSP and in-browser WASM.
+      <br><sub><a href="https://alliecatowo.github.io/puml/">Docs &amp; editor</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/shoal"><img src="assets/projects/shoal.png" alt="Shoal structured shell" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/shoal">Shoal</a></b> · <sub>Rust</sub>
+      <br>A structured shell for humans and agents: typed values, content-addressed tool resolution, capability sandboxing, an MCP-native surface.
+      <br><sub><a href="https://alliecatowo.github.io/shoal/">Manual</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/morbstack"><img src="assets/projects/morbstack.png" alt="Morbstack: a Docker Desktop replacement for macOS" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/morbstack">Morbstack</a></b> · <sub>Swift · Virtualization.framework</sub>
+      <br>Native macOS Docker Desktop replacement: unmodified upstream Docker Engine in one lightweight VM. No account, no telemetry.
+      <br><sub><a href="https://alliecatowo.github.io/morbstack/">Site</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alliecatowo/k9k"><img src="assets/projects/k9k.png" alt="k9k Kubernetes manager" width="100%"></a>
+      <br><b><a href="https://github.com/alliecatowo/k9k">k9k</a></b> · <sub>SwiftUI · Go</sub>
+      <br>Native macOS Kubernetes manager with K9s-style depth: a SwiftUI app plus a bundled client-go helper.
+      <br><sub><a href="https://alliecatowo.github.io/k9k/">Site</a></sub>
+    </td>
+  </tr>
+</table>
 
-## Languages & runtimes
+**Also:**
+[GitHub Stories](https://github.com/alliecatowo/gh-stories) (24-hour Stories for GitHub, in the browser and in `gh`) ·
+[pgarbor](https://github.com/alliecatowo/pgarbor) (single-file, branch-native Postgres in Rust, pre-alpha) ·
+[Daggler](https://github.com/alliecatowo/daggler) (a semantic workbench for GitHub Actions) ·
+[patchrun](https://github.com/alliecatowo/patchrun) (run any command in a throwaway worktree, keep the patch) ·
+[git-why](https://github.com/alliecatowo/git-why) (semantic archaeology for Git)
 
-- **[Lumen](https://github.com/alliecatowo/lumen)** — a Markdown-native, statically typed language in Rust for deterministic agent workflows.
-- **[Shoal](https://github.com/alliecatowo/shoal)** — a structured shell for humans and agents: typed values, content-addressed tool resolution, capability boundaries, and an MCP-native surface.
-- **[puml](https://github.com/alliecatowo/puml)** — a native Rust PlantUML-compatible language/toolchain with no Java, including CLI, LSP, WASM, and SVG/PNG/PDF rendering.
+**More WebMCP:**
+[Storybook WebMCP](https://github.com/alliecatowo/storybook-webmcp) ·
+[OpenAPI WebMCP](https://github.com/alliecatowo/openapi-web-mcp) ·
+[Strudel WebMCP](https://github.com/alliecatowo/strudel-webmcp) ·
+[Careers WebMCP](https://github.com/alliecatowo/careers-webmcp)
 
-## Developer tooling
+→ [Everything on allisons.dev/projects](https://allisons.dev/projects)
 
-- **[Glassy](https://github.com/alliecatowo/glassy)** — a minimal GPU-accelerated terminal emulator in Rust, built around low idle overhead and fast agent-heavy terminal workflows.
-- **[Ticketmaster (`tm`)](https://github.com/alliecatowo/ticket-master)** — an interactive coding agent with a ticket-powered background crew: dispatch workers, inspect their work, review submissions, and keep shipping.
+## Tools I reach for
 
-## How I Like to Build
+- **Languages:** Rust · TypeScript · Python · Swift · Go
+- **Agents:** WebMCP · MCP · Claude Code · Codex · JupyterLab extensions
+- **Systems:** Tokio · wgpu · Cranelift · WebAssembly · Virtualization.framework
+- **Web:** Nuxt · Vue · React · Next.js
+- **Keyboards:** QMK · Vial · ZMK
 
-- Deterministic systems over magical black boxes where reliability matters.
-- Agent workflows should be inspectable, composable, and fast to iterate.
-- Product feel matters as much as architecture quality.
-- I build a lot of prototypes because the fastest way to understand an idea is usually to ship it.
+## Get in touch
 
-## Work With Me
+I'm interested in agent systems, developer tooling, human-in-the-loop AI, and language/runtime design. Tell me what you're working on.
 
-I'm especially interested in agent systems, developer tooling, human-in-the-loop AI, language/runtime design, and interfaces where the interesting state lives somewhere models usually can't see.
+[**allisons.dev/contact**](https://allisons.dev/contact) · [me@allisons.dev](mailto:me@allisons.dev) · [LinkedIn](https://linkedin.com/in/allie-cat) · [X @AllieCatOwO](https://x.com/AllieCatOwO)
 
-**[allisons.dev](https://allisons.dev)** · **[@AllieCatOwO](https://x.com/AllieCatOwO)**
-
-<sub>Software engineer · agent systems + developer tools · she/her · Bay Area, CA</sub>
+<sub>she/her · Bay Area, CA</sub>
