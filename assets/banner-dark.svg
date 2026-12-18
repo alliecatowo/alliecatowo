@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Allison Coleman. Agent systems, developer tools, languages and runtimes.">
+  <rect width="1200" height="300" rx="18" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#30363d"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#9198a1">
+    <text x="64" y="74"><tspan fill="#f472b6">~/allisons.dev</tspan> $ whoami</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="62" y="150" font-size="68" font-weight="700" fill="#f0f6fc" letter-spacing="-1.5">Allison Coleman</text>
+    <text x="64" y="200" font-size="26" fill="#9198a1">Agent systems <tspan fill="#f472b6">·</tspan> Developer tools <tspan fill="#f472b6">·</tspan> Languages &amp; runtimes</text>
+    <rect x="64" y="226" width="366" height="40" rx="20" fill="#3d2e00"/>
+    <text x="86" y="253" font-size="18" font-weight="600" fill="#f2cc60">★  OpenAI WebMCP Challenge winner</text>
+  </g>
+  <g fill="none" stroke="#f472b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M1010 92 l36 36 l-36 36"/>
+    <path d="M1060 164 h64"/>
+  </g>
+</svg>
